@@ -1,0 +1,5 @@
+# 官方原件与译本必须逐字节一致，禁止换行符转换
+original/** -text
+translation-zh/** -text
+
+*.md text eol=lf
